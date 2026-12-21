@@ -1,0 +1,6 @@
+{
+  "name": "Tax Saving Assistant AI",
+  "description": "FY 2025–26 Indian income tax planning prototype comparing Old and New tax regimes with scenario optimisation, report exports, and an interactive tax advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
